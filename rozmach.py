@@ -22,5 +22,3 @@ while i<4:
             print("Udało się! Jak to mówią: rzutem na taśmę...")
     i+=1
 #trutututu sprwadzanie co ten git śledzi
-
-
